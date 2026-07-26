@@ -301,6 +301,7 @@ public final class SpleefPlugin extends JavaPlugin {
         );
 
         arena.buildGame(world);
+        arena.clearLobbyWalls(world);
         gameStarted = true;
         activePlayers.clear();
         activePlayers.addAll(joinedPlayers);

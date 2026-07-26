@@ -157,6 +157,20 @@ public final class SpleefArena {
         }
     }
 
+    public void clearLobbyWalls(World world) {
+        for (int y = getSpawnLayerY() + 1; y <= getSpawnLayerY() + 4; y++) {
+            for (int x = minX; x <= maxX; x++) {
+                world.getBlockAt(x, y, minZ).setType(Material.AIR, false);
+                world.getBlockAt(x, y, maxZ).setType(Material.AIR, false);
+            }
+
+            for (int z = minZ; z <= maxZ; z++) {
+                world.getBlockAt(minX, y, z).setType(Material.AIR, false);
+                world.getBlockAt(maxX, y, z).setType(Material.AIR, false);
+            }
+        }
+    }
+
     public void clearSpawnLayer(World world) {
         for (int x = minX; x <= maxX; x++) {
             for (int z = minZ; z <= maxZ; z++) {
