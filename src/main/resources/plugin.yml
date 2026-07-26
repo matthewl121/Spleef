@@ -6,5 +6,5 @@ author: MC.Radical.Cool
 description: Spleef mini-game plugin for the MC.Radical.Cool server.
 commands:
   spleef:
-    description: Spleef arena setup and status commands.
-    usage: /spleef <pos1|pos2|arena>
+    description: Spleef lobby setup, join, leave, size, levels, and start commands.
+    usage: /spleef <pos1|pos2|join|leave|size|levels|start|arena>

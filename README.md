@@ -7,8 +7,9 @@ Minecraft plugin scaffold for the **MC.Radical.Cool** server.
 - Maven build for a Paper plugin
 - Java 21 source target
 - Plugin entry point and `plugin.yml`
-- A six-floor Spleef arena setup flow
-- `/spleef pos1`, `/spleef pos2`, and `/spleef arena create` commands
+- A mansion-style lobby room where players join before the match starts
+- `/spleef pos1`, `/spleef pos2`, `/spleef arena create`, `/spleef join`, `/spleef leave`, `/spleef size`, `/spleef levels`, and `/spleef start` commands
+- A glass staging floor above the first level for up to 10 players
 
 ## Build
 
@@ -28,8 +29,11 @@ The compiled jar will be in `target/`.
 
 1. Stand at one corner of the arena and run `/spleef pos1`.
 2. Stand at the opposite corner and run `/spleef pos2`.
-3. Run `/spleef arena create` to build the six snow floors and the lava layer below the bottom floor.
-4. Use `/spleef arena info` to confirm the stored arena bounds.
+3. Run `/spleef arena create` to build the mansion-style lobby room and glass staging floor.
+4. Have the host set the match size with `/spleef size <number>` and the level count with `/spleef levels <number>`.
+5. Have players use `/spleef join` to spawn into the lobby room.
+6. Run `/spleef start` to build the configured snow floors, remove the glass staging floor, and drop everyone into the match.
+7. Use `/spleef arena info` to confirm the stored lobby and match settings.
 
 ## Next steps
 

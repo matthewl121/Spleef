@@ -40,13 +40,21 @@ public final class SpleefListener implements Listener {
         }
 
         Player player = event.getPlayer();
+        SpleefArena arena = plugin.getArena();
+        if (arena == null || !arena.contains(event.getTo())) {
+            return;
+        }
+
+        if (!plugin.isActivePlayer(player.getUniqueId())) {
+            return;
+        }
+
         if (!player.isOnGround()) {
             return;
         }
 
         Block floorBlock = event.getTo().clone().subtract(0, 1, 0).getBlock();
-        SpleefArena arena = plugin.getArena();
-        if (arena == null || !arena.contains(floorBlock.getLocation())) {
+        if (!arena.contains(floorBlock.getLocation())) {
             return;
         }
 
