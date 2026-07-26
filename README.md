@@ -1,28 +1,38 @@
- # Spleef
+# Spleef
 
-Spleef is a Minecraft mini-game plugin being developed for the **MC.Radical.Cool** server.
+Minecraft plugin scaffold for the **MC.Radical.Cool** server.
 
-## Overview
+## What is set up
 
-This repository contains the code for a Spleef game mode where players break blocks beneath each other to make opponents fall. The goal is to be the last player standing.
+- Maven build for a Paper plugin
+- Java 21 source target
+- Plugin entry point and `plugin.yml`
+- A six-floor Spleef arena setup flow
+- `/spleef pos1`, `/spleef pos2`, and `/spleef arena create` commands
 
-## Features
+## Build
 
-- Multiplayer Spleef gameplay
-- Arena-based match flow
-- Easy server integration for MC.Radical.Cool
-- Designed as a plugin for a Minecraft server
+```bash
+mvn package
+```
 
-## Status
+The compiled jar will be in `target/`.
 
-This project is in active development.
+## Deploy
 
-## Server
+1. Build the jar with `mvn package`.
+2. Copy the jar from `target/` into the server's `plugins/` folder.
+3. Make sure the server runs a Paper version compatible with the `paper.version` in `pom.xml`.
 
-Built for:
+## Arena Setup
 
-- **MC.Radical.Cool**
+1. Stand at one corner of the arena and run `/spleef pos1`.
+2. Stand at the opposite corner and run `/spleef pos2`.
+3. Run `/spleef arena create` to build the six snow floors and the lava layer below the bottom floor.
+4. Use `/spleef arena info` to confirm the stored arena bounds.
 
-## License
+## Next steps
 
-No license has been specified yet.
+- Add arena management and match flow.
+- Add join/leave commands and player state handling.
+- Wire in scoreboard, countdown, and win detection.

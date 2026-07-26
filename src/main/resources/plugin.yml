@@ -1,0 +1,10 @@
+name: Spleef
+version: 0.1.0-SNAPSHOT
+main: io.radicalcool.spleef.SpleefPlugin
+api-version: "1.21"
+author: MC.Radical.Cool
+description: Spleef mini-game plugin for the MC.Radical.Cool server.
+commands:
+  spleef:
+    description: Spleef arena setup and status commands.
+    usage: /spleef <pos1|pos2|arena>
